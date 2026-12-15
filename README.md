@@ -7,7 +7,7 @@ I build AI tools that solve practical problems, like agents that review code and
 - 🔭 Currently working on: AI agents for GitLab workflows
 - 🌱 Learning: LangChain, CrewAI, and PyTorch
 - 📫 Reach me: ayan84956@gmail.com
-- 🌐 Portfolio: [ayan84956-source.github.io/Portfolio](https://ayan84956-source.github.io/Portfolio/)
+- 🌐 Portfolio: [ayan84956-source.github.io/](ayan84956-source/ayan84956-source)
 
 ## 🛠️ Tech Stack
 
